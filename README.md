@@ -1,5 +1,7 @@
 # Zabbix Template Proxmox VE REST API
 
+Blog post (German): https://selfhosted.rzen.at/proxmox-ve-rest-api-zabbix/
+
 This Zabbix template enables full monitoring of a Proxmox VE environment via the official REST API (Proxmox VE 7.0+). No Zabbix agent is required inside VMs or on the PVE host. It collects host and cluster metrics, VM and LXC container data, backup jobs, storage status, tasks, network interfaces, HA resources, disk health, and user accounts. It also covers the PVE services themselves, ZFS pools, replication jobs, certificate expiry, APT repository state and the subscription status, the HA local resource managers, SDN zones and Ceph.
 
 Works on standalone single-node setups as well as full clusters. Ceph is detected automatically, on clusters without Ceph no Ceph item is created.
